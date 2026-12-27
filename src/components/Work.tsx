@@ -37,19 +37,19 @@ const projects: Project[] = [
     code: "https://github.com/Premanand-aiml/talent-market-scout",
   },
   {
-    title: "Pneumonia Detection — Multi-Pathology Chest X-Ray AI",
-    category: "Deep Learning & Published Research • 2025 – 2026",
+    title: "Pneumonia Detection — 15-Label Chest X-Ray Research Prototype",
+    category: "Deep Learning & Co-Authored Research • 2025 – 2026",
     summary:
-      "Fine-tuned DenseNet-121 for 15-label chest X-ray pathology detection on 20,216 images, achieving 94.75% sensitivity, 83.11% specificity, and 0.9235 AUC on 3,000 held-out scans. Features Grad-CAM heatmaps, DICOM/PNG/JPG single & batch screening, downloadable PDF reports, and Docker deployment on Render. Co-authored paper in IRJMETS (Apr 2026).",
+      "Research prototype that scores 15 chest X-ray labels with a DenseNet-121 model and generates Grad-CAM attention maps, served through a FastAPI + React UI with DICOM/PNG/JPG uploads, batch scoring, and PDF summaries. The co-authored IRJMETS paper (April 2026) reports 94.75% sensitivity, 83.11% specificity, and 0.9235 AUC on 3,000 held-out images. Not a medical device and not clinically validated.",
     tools: "PyTorch, DenseNet-121, Grad-CAM, FastAPI, React, Docker, Render",
     images: [
-      { src: "/images/pneumonia-detail.jpg", label: "Grad-CAM Analysis" },
-      { src: "/images/pneumonia-home.jpg", label: "Suite Home" },
+      { src: "/images/pneumonia-detail.jpg", label: "Detailed Analysis" },
+      { src: "/images/pneumonia-home.jpg", label: "Research Prototype Home" },
     ],
     link: "https://pneumonia-detection-8l1f.onrender.com",
     code: "https://github.com/Premanand-aiml/pneumonia-detection",
     paper:
-      "https://irjmets.com/paperdetail.php?paperId=beae9a5e7e0e51ba28a5889f383afa76",
+      "https://www.irjmets.com/paperdetail.php?paperId=beae9a5e7e0e51ba28a5889f383afa76",
   },
   {
     title: "AI Auto-Editor, ClipForge & AI Wonderland",
