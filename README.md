@@ -4,6 +4,8 @@ Source code for my personal portfolio website.
 
 **Live:** [premanand.vercel.app](https://premanand.vercel.app)
 
+[![CI](https://github.com/Premanand-aiml/premanand-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Premanand-aiml/premanand-portfolio/actions/workflows/ci.yml)
+
 ![Portfolio preview](public/images/preview.png)
 
 ## Stack
