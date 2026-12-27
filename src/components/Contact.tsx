@@ -24,8 +24,8 @@ const Contact = () => {
             <p>Ulhasnagar, Maharashtra (Mumbai Region)</p>
             <h4>Education</h4>
             <p>
-              B.E. Computer Engineering | Mumbai University (WIET) | Sem 8 SGPI:
-              8.33/10.0
+              B.E. Computer Science & Engineering | University of Mumbai | Sem 8
+              SGPI: 8.33/10.0
             </p>
           </div>
           <div className="contact-box">

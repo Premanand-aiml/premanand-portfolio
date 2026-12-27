@@ -59,16 +59,16 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>B.E. Computer Engineering</h4>
-                <h5>Mumbai University (WIET)</h5>
+                <h4>B.E. Computer Science & Engineering</h4>
+                <h5>University of Mumbai</h5>
               </div>
               <h3>2026</h3>
             </div>
             <p>
-              Watumull Institute of Electronics Engineering & Computer
-              Technology, University of Mumbai. Semester 8 SGPI: 8.33/10.0.
-              Certifications: TNS India Foundation, MSME (AI & Data Science, AI
-              in Healthcare), IDEMI Mumbai (Jul 2026), Kaggle AI Agent Workshop.
+              B.E. Computer Science & Engineering, University of Mumbai.
+              Semester 8 SGPI: 8.33/10.0. Certifications: TNS India Foundation,
+              MSME (AI & Data Science, AI in Healthcare), IDEMI Mumbai (Jul
+              2026), Kaggle AI Agent Workshop.
             </p>
           </div>
         </div>
