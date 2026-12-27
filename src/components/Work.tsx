@@ -24,17 +24,17 @@ type Project = {
 
 const projects: Project[] = [
   {
-    title: "Talent Market Scout Agent (TASK1)",
+    title: "Talent Market Scout Agent",
     category: "Agentic AI & Tool Calling • 2026",
     summary:
-      "LangGraph StateGraph agent that turns a hiring request into an evidence-backed talent market brief from live Adzuna job postings — with human-in-the-loop interrupt()/Command(resume=) clarification, bounded 2-retry search loop, deduplication, batched analysis of up to 200 postings, salary normalization, Pydantic-validated JSON/Markdown outputs, and 27 automated tests.",
+      "LangGraph StateGraph agent that turns a hiring request into an evidence-backed talent market brief from live Adzuna job postings — with human-in-the-loop interrupt()/Command(resume=) clarification, bounded 2-retry search loop, deduplication, batched analysis of up to 200 postings, salary normalization, Pydantic-validated JSON/Markdown outputs, and 30 mocked tests run in GitHub Actions CI.",
     tools: "LangGraph, LangChain, FastAPI, Adzuna REST API, Pydantic, Render",
     images: [
       { src: "/images/talent-scout-dashboard.png", label: "Brief Dashboard" },
       { src: "/images/talent-scout-home.jpg", label: "Agent Input UI" },
     ],
     link: "https://task1-sfn3.onrender.com",
-    code: "https://github.com/Premanand-aiml/TASK1",
+    code: "https://github.com/Premanand-aiml/talent-market-scout",
   },
   {
     title: "Pneumonia Detection — Multi-Pathology Chest X-Ray AI",

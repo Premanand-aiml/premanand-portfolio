@@ -1,16 +1,36 @@
-# My Portfolio Wesbite - Overview 🚀
+# Premanand Gawali — Portfolio
 
-This repository contains the open source version of my porfolio website.
-Do check it out!
+Source code for my personal portfolio website.
 
-## Instructions 🛠️
+**Live:** [premanand.vercel.app](https://premanand.vercel.app)
 
-I have modified the gsap club plugins with the trial plugins, but with the trial plugin you cannot host it🔴. So for Club plugins, Check out here: https://gsap.com/docs/v3/Installation/
+![Portfolio preview](public/images/preview.png)
 
-**Techstack** - React, TypeScript, GSAP, ThreeJS, WebGL, HTML, Css, JavaScript
+## Stack
 
-![Portfolio-Preview](public/images/preview.png)
+- **React 18** + **TypeScript** + **Vite**
+- **Three.js** via `@react-three/fiber`, `@react-three/drei`, and `@react-three/postprocessing` for the interactive 3D hero character
+- **GSAP** (`gsap`, `@gsap/react`) with `ScrollTrigger`, `ScrollSmoother`, and `SplitText` imports for scroll and text animations
+- `react-icons`, `react-fast-marquee`, and `@vercel/analytics`
+
+## Local development
+
+Requires Node.js 18+ (developed and built on Node 24).
+
+```bash
+npm install
+npm run dev       # start the Vite dev server
+npm run build     # production build to dist/
+npm run preview   # preview the production build
+npm run lint      # ESLint
+```
+
+Project content lives in [`src/components/Work.tsx`](src/components/Work.tsx); the 3D character and scroll animations are under `src/components/` and `public/models/`.
+
+## GSAP plugin note
+
+The UI imports GSAP's `ScrollSmoother` and `SplitText` plugins, and `package.json` also includes the `gsap-trial` package. Before reusing this template commercially, check [GSAP's licensing terms](https://gsap.com/docs/v3/Installation/) and make sure any Club-only or trial plugins are covered by an appropriate license.
 
 ## License
 
-This project is open source and available under the [MIT License](LICENSE).
+Open source under the [MIT License](LICENSE).
